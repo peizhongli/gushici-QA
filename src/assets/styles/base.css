@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --main-color: #b57e34;
+  --light-color: #e3cfb3;
+  --van-primary-color: var(--main-color);
+  --van-sidebar-selected-background: #e5c8a1;
+  --van-sidebar-background: var(--light-color);
+  --van-circle-text-color: var(--main-color);
+  --van-circle-text-font-size: 18px;
+  --van-circle-layer-color: #dbbe97;
+  --van-checkbox-border-color: var(--main-color);
+  --van-sidebar-width: 60px;
+  --van-sidebar-selected-border-height: 100%;
+  --van-search-padding: 0;
+  --van-notice-bar-height: 30px;
+  --van-progress-background: #fff;
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  background: var(--light-color);
+  color: #333;
+}
